@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHS Curriculum Exit Tracking Survey</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .intro-section {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        .intro-section h2 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .intro-section p {
+            margin-bottom: 1rem;
+        }
+
+        .survey-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .survey-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .survey-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .survey-card h3 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        .survey-card p {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+        }
+
+        .btn-secondary {
+            background-color: #95a5a6;
+        }
+
+        .btn-secondary:hover {
+            background-color: #7f8c8d;
+        }
+
+        .info-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .info-box {
+            background: #ecf0f1;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .info-box h4 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            opacity: 0.9;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .container {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>SHS Curriculum Exit Tracking Survey</h1>
+        <p>Senior High School Graduate Tracer Study</p>
+    </header>
+
+    <main class="container">
+        <section class="intro-section">
+            <h2>Welcome to the SHS Exit Survey Portal</h2>
+            <p>
+                This tracking survey is designed to gather information from Senior High School graduates
+                about their educational and career paths after completing their curriculum. Your feedback
+                is valuable in helping us improve our programs and support future students.
+            </p>
+            <p>
+                Please select an option below to begin. The survey is anonymous and your responses
+                will be kept confidential.
+            </p>
+        </section>
+
+        <section class="survey-options">
+            <div class="survey-card">
+                <h3>📝 Take the Survey</h3>
+                <p>Complete the exit tracking survey to share your post-graduation plans and experiences.</p>
+                <a href="survey-form.php" class="btn">Start Survey</a>
+            </div>
+
+            <div class="survey-card">
+                <h3>📊 View Results</h3>
+                <p>Browse aggregate data and insights from previous survey responses.</p>
+                <a href="results.html" class="btn btn-secondary">View Results</a>
+            </div>
+
+            <div class="survey-card">
+                <h3>ℹ️ About This Survey</h3>
+                <p>Learn more about the purpose, methodology, and how your data is used.</p>
+                <a href="about.html" class="btn btn-secondary">Learn More</a>
+            </div>
+
+            <div class="survey-card" style="background: #e8f4fd; border: 2px solid #3498db;">
+                <h3>🔐 Admin Login</h3>
+                <p>Manage survey questions and view responses.</p>
+                <a href="admin.php" class="btn" style="background-color: #2c3e50;">Admin Panel</a>
+                <a href="stats.php" class="btn btn-secondary" style="margin-top: 0.5rem; display: block;">📊 View Stats</a>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="info-box">
+                <h4>🎯 Purpose</h4>
+                <p>Track graduate outcomes and improve curriculum effectiveness</p>
+            </div>
+
+            <div class="info-box">
+                <h4>⏱️ Time</h4>
+                <p>Takes approximately 10-15 minutes to complete</p>
+            </div>
+
+            <div class="info-box">
+                <h4>🔒 Privacy</h4>
+                <p>All responses are anonymous and confidential</p>
+            </div>
+
+            <div class="info-box">
+                <h4>📧 Support</h4>
+                <p>Contact us for questions or technical issues</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 SHS Curriculum Exit Tracking Survey. All rights reserved.</p>
+        <p>Managed by the Academic Affairs Office</p>
+    </footer>
+</body>
+</html>
